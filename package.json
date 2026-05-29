@@ -1,0 +1,17 @@
+{
+  "name": "big-server-antix",
+  "version": "2.1.0",
+  "description": "Big robust antiX server: member app + admin app + REST API + WebSocket + presence + private delivery",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check scripts/doctor.js",
+    "doctor": "node scripts/doctor.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "ws": "^8.17.1"
+  }
+}
